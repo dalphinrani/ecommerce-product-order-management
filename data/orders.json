@@ -1,0 +1,10 @@
+[
+    {
+        "order_id": "O101",
+        "customer_id": "C101",
+        "product_id": "P101",
+        "quantity": 2,
+        "total_amount": 120000.0,
+        "status": "Cancelled"
+    }
+]
